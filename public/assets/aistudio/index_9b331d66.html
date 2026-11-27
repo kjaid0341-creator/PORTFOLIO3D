@@ -1,0 +1,1213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Safak Ali — AI/ML Engineer &amp; Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Safak Ali — B.Tech CSE (AI & ML) student, AI/ML Engineer, and Full-Stack Developer in Delhi NCR, India." />
+    <meta property="og:title" content="Safak Ali — AI/ML Engineer & Full-Stack Developer" />
+    <meta property="og:description" content="Turning ideas into intelligent solutions. Portfolio of Safak Ali — Generative AI, LLMs, RAG, and Full-Stack Engineering." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+        }
+      }
+    </script>
+    <style>
+:root{--bg:#0a0a0b;--ink:#f4f1ea;--mid:#8d8b86;--line:rgba(244,241,234,.14);--surface:rgba(244,241,234,.025)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);scroll-behavior:smooth}
+body{font-family:'Inter Tight',system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+
+/* ---------- Vante 3D Scroll Hero ---------- */
+#track{height:900vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--bg)}
+.hl{position:absolute;left:0;right:0;font-weight:400;font-size:clamp(40px,6.7vw,130px);line-height:1;letter-spacing:-.055em;white-space:nowrap;text-align:center;will-change:transform}
+#l1{top:calc(50% - .98em)}
+#l2{top:calc(50% + .03em)}
+#l1 span,#l2 span{display:inline-block}
+#l1 span{margin-right:15vw}
+#l2 span{margin-left:15vw}
+#cap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:17em;text-align:center;font-size:clamp(9px,.74vw,13px);font-weight:500;line-height:1.3;letter-spacing:.03em;text-transform:uppercase;color:var(--ink)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.top{position:absolute;left:32px;right:32px;top:26px;display:flex;align-items:center;justify-content:flex-start;pointer-events:none;z-index:3}
+.acts{margin-left:auto}
+#pager{display:flex;margin:-26px 0 0 28px;pointer-events:auto}
+#pager button{display:grid;place-items:center;width:44px;height:50px;border:1px solid var(--line);border-top:0;margin-left:-1px;font:400 11px 'IBM Plex Mono',monospace;color:var(--mid);transition:color .2s,background .2s}
+#pager button:hover{color:var(--ink);background:rgba(244,241,234,.06)}
+#glow{position:absolute;left:0;right:0;top:0;height:42%;background:linear-gradient(rgba(244,241,234,.1),rgba(244,241,234,0));pointer-events:none}
+#cross{position:absolute;left:32px;right:32px;top:37.5%;height:1px;background:var(--line);pointer-events:none}
+#cross i{position:absolute;left:50%;top:-.62em;margin-left:-.3em;font:400 13px 'IBM Plex Mono',monospace;color:var(--mid);background:var(--bg);padding:0 .3em;line-height:1.2}
+.logo{display:flex;align-items:center;gap:9px;font-size:19px;font-weight:600;letter-spacing:.09em;pointer-events:auto;text-decoration:none;white-space:nowrap}
+.logo svg{width:22px;height:18px;fill:var(--ink);flex-shrink:0}
+.acts{display:flex;align-items:center;gap:7px;pointer-events:auto}
+.pill-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:32px;padding:0 15px;border:1px solid rgba(244,241,234,.55);border-radius:99px;color:var(--ink);text-decoration:none;font-size:12px;font-weight:500;letter-spacing:.06em;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.pill-btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pill-btn i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.pill-btn b{display:block;width:13px;height:7px;border-top:1px solid currentColor;border-bottom:1px solid currentColor}
+#hint{position:absolute;left:50%;top:33px;transform:translateX(-50%);font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;color:var(--ink);padding-bottom:6px;border-bottom:1px solid var(--line);text-decoration:none;z-index:3;white-space:nowrap;transition:opacity .2s}
+.bot{position:absolute;left:32px;right:32px;bottom:26px;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;font-size:12.5px;line-height:1.35;pointer-events:none;z-index:3}
+.bot p{color:var(--ink);max-width:25em}
+.bot .mid{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;white-space:nowrap}
+.bot .mid s{text-decoration:none;color:var(--mid);margin:0 .85em}
+.bot .r{justify-self:end;display:flex;gap:12px;align-items:center;font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;pointer-events:auto;text-decoration:none;white-space:nowrap}
+.bot .r:after{content:"";width:22px;height:1px;background:var(--ink);transition:width .2s}
+.bot .r:hover:after{width:34px}
+#rule{position:absolute;left:3.5vw;right:3.5vw;top:50%;height:1px;background:var(--line);transform-origin:left;transform:scaleX(0);pointer-events:none}
+#name{position:absolute;left:0;top:0;padding:6px 11px;background:var(--ink);color:var(--bg);border-radius:99px;font-size:11.5px;font-weight:600;letter-spacing:.04em;pointer-events:none;opacity:0;transition:opacity .16s;white-space:nowrap;z-index:4}
+
+/* ---------- Portfolio Below Hero ---------- */
+#portfolio{position:relative;background:var(--bg);border-top:1px solid var(--line)}
+
+/* Sticky Portfolio Sub-Header */
+.p-nav{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.p-links{display:flex;align-items:center;gap:24px;font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;color:var(--mid)}
+.p-links a{text-decoration:none;padding:4px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s;white-space:nowrap}
+.p-links a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+
+/* Editorial Section Structure */
+.sec{padding:96px 32px;border-bottom:1px solid var(--line)}
+.sec-inner{max-width:1360px;margin:0 auto}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding-bottom:24px;margin-bottom:56px;border-bottom:1px solid var(--line)}
+.sec-idx{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.08em;color:var(--mid);text-transform:uppercase}
+.sec-tag{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;color:var(--mid);text-transform:uppercase;text-align:right}
+
+/* 01 / About */
+.about-hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start;margin-bottom:64px}
+.about-title{font-weight:400;font-size:clamp(34px,4.4vw,72px);line-height:1.02;letter-spacing:-.04em;text-wrap:balance;margin-bottom:24px}
+.about-sub{font-size:clamp(16px,1.2vw,20px);line-height:1.5;color:var(--mid);max-width:34em}
+.about-prose{display:flex;flex-direction:column;gap:18px;font-size:15.5px;line-height:1.68;color:rgba(244,241,234,.88)}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
+.fact-cell{padding:22px 24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.fact-cell:last-child{border-right:0}
+.fact-k{font:400 11px 'IBM Plex Mono',monospace;letter-spacing:.07em;color:var(--mid);text-transform:uppercase}
+.fact-v{font-size:14.5px;font-weight:500;line-height:1.35;color:var(--ink)}
+
+/* 02 / Skills */
+.core-label{font:400 11px 'IBM Plex Mono',monospace;letter-spacing:.07em;color:var(--mid);text-transform:uppercase;margin-bottom:18px}
+.core-row{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin-bottom:48px}
+.core-item{padding:34px 26px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:22px;transition:background .2s}
+.core-item:last-child{border-right:0}
+.core-item:hover{background:var(--surface)}
+.core-num{font:400 11px 'IBM Plex Mono',monospace;color:var(--mid);letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.core-name{font-size:clamp(24px,2.2vw,36px);font-weight:500;letter-spacing:-.03em;line-height:1}
+.skill-matrix{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.skill-cat{padding:30px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:18px}
+.skill-cat-title{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.07em;color:var(--mid);text-transform:uppercase}
+.skill-list{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:16px;font-weight:500;line-height:1.5;color:var(--ink)}
+.skill-list span{display:inline-flex;align-items:center;gap:18px}
+.skill-list span:not(:last-child):after{content:"/";color:var(--mid);font:400 12px 'IBM Plex Mono',monospace}
+
+/* 03 / Projects */
+.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.proj-card{padding:36px 32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;min-height:310px;transition:background .22s}
+.proj-card:hover{background:var(--surface)}
+.proj-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px;font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;color:var(--mid);text-transform:uppercase}
+.proj-title{font-size:clamp(26px,2.4vw,38px);font-weight:500;letter-spacing:-.035em;line-height:1.08;margin-bottom:14px}
+.proj-desc{font-size:15px;line-height:1.6;color:rgba(244,241,234,.82);max-width:34em;margin-bottom:32px}
+.proj-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:auto}
+
+/* 04 / Education */
+.edu-grid{display:grid;grid-template-columns:repeat(2,1fr);border:1px solid var(--line)}
+.edu-card{padding:36px 32px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:22px}
+.edu-card:last-child{border-right:0}
+.edu-kicker{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;color:var(--mid);text-transform:uppercase}
+.edu-school{font-size:clamp(22px,2vw,30px);font-weight:500;letter-spacing:-.03em;line-height:1.15}
+.edu-rows{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.edu-row{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.45}
+.edu-row span:first-child{font:400 11px 'IBM Plex Mono',monospace;letter-spacing:.06em;color:var(--mid);text-transform:uppercase;padding-top:2px}
+
+/* 05 / Achievements & Interests */
+.split-grid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line)}
+.split-col{padding:36px 32px;border-right:1px solid var(--line)}
+.split-col:last-child{border-right:0}
+.split-h{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.07em;color:var(--mid);text-transform:uppercase;margin-bottom:24px}
+.item-list{list-style:none;display:flex;flex-direction:column}
+.item-list li{display:grid;grid-template-columns:36px 1fr;gap:14px;padding:15px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.5;align-items:baseline}
+.item-list li:last-child{border-bottom:1px solid var(--line)}
+.item-n{font:400 11px 'IBM Plex Mono',monospace;color:var(--mid);font-variant-numeric:tabular-nums}
+
+/* 06 / Contact */
+.contact-lead{font-weight:400;font-size:clamp(32px,4.5vw,70px);line-height:1.02;letter-spacing:-.04em;text-wrap:balance;max-width:16em;margin-bottom:48px}
+.contact-list{border-top:1px solid var(--line)}
+.contact-row{display:grid;grid-template-columns:160px 1fr auto;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.contact-k{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.07em;color:var(--mid);text-transform:uppercase}
+.contact-v{font-size:clamp(16px,1.4vw,22px);font-weight:500;letter-spacing:-.02em;word-break:break-word}
+.contact-actions{display:flex;align-items:center;gap:8px}
+
+/* Footer */
+.p-footer{padding:28px 32px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;font-size:12.5px}
+.p-footer .f-mid{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.05em;color:var(--mid);text-align:center}
+.p-footer .f-r{justify-self:end;font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.05em;color:var(--mid);font-variant-numeric:tabular-nums}
+
+/* Drawer Menu */
+.menu-overlay{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column;justify-content:space-between;padding:26px 32px;opacity:0;pointer-events:none;transition:opacity .22s ease}
+.menu-overlay.open{opacity:1;pointer-events:auto}
+.menu-top{display:flex;align-items:center;justify-content:space-between;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.menu-nav{display:flex;flex-direction:column;max-width:1100px;width:100%;margin:auto 0}
+.menu-nav a{display:grid;grid-template-columns:72px 1fr auto;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding-left .2s,color .2s}
+.menu-nav a:first-child{border-top:1px solid var(--line)}
+.menu-nav a span:first-child{font:400 12px 'IBM Plex Mono',monospace;color:var(--mid);letter-spacing:.06em}
+.menu-nav a span:nth-child(2){font-size:clamp(26px,3.6vw,52px);font-weight:400;letter-spacing:-.035em}
+.menu-nav a span:last-child{font:400 12px 'IBM Plex Mono',monospace;color:var(--mid)}
+.menu-nav a:hover{padding-left:14px}
+.menu-nav a:hover span:last-child{color:var(--ink)}
+.menu-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;border-top:1px solid var(--line);font:400 11.5px 'IBM Plex Mono',monospace;color:var(--mid);letter-spacing:.05em}
+
+/* Project Detail Modal */
+.modal-backdrop{position:fixed;inset:0;z-index:70;background:rgba(10,10,11,.92);display:grid;place-items:center;padding:24px;opacity:0;pointer-events:none;transition:opacity .2s ease}
+.modal-backdrop.open{opacity:1;pointer-events:auto}
+.modal-box{width:100%;max-width:680px;background:var(--bg);border:1px solid var(--line);padding:36px 32px;display:flex;flex-direction:column;gap:24px}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.modal-title{font-size:clamp(26px,3vw,38px);font-weight:500;letter-spacing:-.035em;line-height:1.1}
+.modal-body{font-size:15.5px;line-height:1.65;color:rgba(244,241,234,.88)}
+.modal-specs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.modal-spec{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.modal-spec span:first-child{font:400 11px 'IBM Plex Mono',monospace;letter-spacing:.06em;color:var(--mid);text-transform:uppercase}
+
+@media (max-width:1024px){
+  .about-hero{grid-template-columns:1fr;gap:36px}
+  .facts-grid,.core-row{grid-template-columns:repeat(2,1fr)}
+  .fact-cell:nth-child(2n),.core-item:nth-child(2n){border-right:0}
+  .fact-cell:nth-child(-n+2),.core-item:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .skill-matrix{grid-template-columns:repeat(2,1fr)}
+  .p-links{display:none}
+}
+@media (max-width:760px){
+  .top{left:18px;right:18px;top:18px}.bot{left:18px;right:18px;bottom:18px;grid-template-columns:1fr auto}.bot .mid{display:none}
+  #hint,#pager{display:none}.bot p{max-width:17em;font-size:11px}
+  .p-nav{padding:14px 18px}
+  .sec{padding:64px 18px}
+  .sec-head{flex-direction:column;align-items:flex-start;margin-bottom:36px}
+  .facts-grid,.core-row,.skill-matrix,.proj-grid,.edu-grid,.split-grid{grid-template-columns:1fr}
+  .fact-cell,.core-item,.edu-card,.split-col{border-right:0;border-bottom:1px solid var(--line)}
+  .fact-cell:last-child,.core-item:last-child,.edu-card:last-child,.split-col:last-child{border-bottom:0}
+  .proj-card{padding:26px 20px;min-height:auto}
+  .edu-row{grid-template-columns:1fr;gap:4px}
+  .contact-row{grid-template-columns:1fr;gap:10px;align-items:start}
+  .p-footer{grid-template-columns:1fr;padding:24px 18px;text-align:left}
+  .p-footer .f-mid,.p-footer .f-r{justify-self:start;text-align:left}
+  .menu-overlay{padding:18px}
+  .menu-nav a{grid-template-columns:44px 1fr auto;padding:14px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+    </style>
+  </head>
+  <body>
+<div id="track">
+  <main class="stage" id="stage">
+    <h1 aria-label="Intelligent systems">
+      <div class="hl" id="l1" aria-hidden="true"><span>INTELLIGENT</span></div>
+      <div class="hl" id="l2" aria-hidden="true"><span>SYSTEMS</span></div>
+    </h1>
+    <div id="cap">Turning ideas into intelligent solutions.</div>
+    <div id="glow"></div>
+    <div id="cross"><i>+</i></div>
+    <div id="rule"></div>
+    <canvas id="gl"></canvas>
+    <a id="hint" href="#contact">kjaid0341@gmail.com &nbsp;→</a>
+    <header class="top">
+      <a class="logo" href="#track"><svg viewBox="0 0 22 18" aria-hidden="true"><path d="M11 0l11 18h-6.200L11 9.600 6.200 18H0z"/></svg>SAFAK ALI</a>
+      <div id="pager">
+        <button type="button" id="prev-btn" aria-label="Scroll to top">←</button>
+        <button type="button" id="next-btn" aria-label="Skip to portfolio">→</button>
+      </div>
+      <nav class="acts" aria-label="Primary actions">
+        <a class="pill-btn" href="#contact"><i></i>LET'S TALK</a>
+        <button type="button" class="pill-btn" id="open-menu-hero" aria-label="Open navigation menu">MENU<b></b></button>
+      </nav>
+    </header>
+    <footer class="bot">
+      <p>AI/ML Engineer &amp; Full-Stack Developer — B.Tech CSE (AI &amp; ML), 2nd Year · Delhi NCR, India.</p>
+      <div class="mid">AI<s>/</s>GEN AI<s>/</s>FULL-STACK<s>/</s>DSA</div>
+      <a class="r" href="#about">SCROLL TO EXPLORE</a>
+    </footer>
+    <div id="name"></div>
+  </main>
+</div>
+
+<div id="portfolio">
+  <nav class="p-nav" aria-label="Portfolio navigation">
+    <a class="logo" href="#track"><svg viewBox="0 0 22 18" aria-hidden="true"><path d="M11 0l11 18h-6.200L11 9.600 6.200 18H0z"/></svg>SAFAK ALI</a>
+    <div class="p-links">
+      <a href="#about">01 / ABOUT</a>
+      <a href="#skills">02 / SKILLS</a>
+      <a href="#projects">03 / PROJECTS</a>
+      <a href="#education">04 / EDUCATION</a>
+      <a href="#recognition">05 / RECOGNITION</a>
+      <a href="#contact">06 / CONTACT</a>
+    </div>
+    <div class="acts">
+      <a class="pill-btn" href="#contact"><i></i>LET'S TALK</a>
+      <button type="button" class="pill-btn" id="open-menu-nav" aria-label="Open navigation menu">MENU<b></b></button>
+    </div>
+  </nav>
+
+  <!-- Section 01: About Me -->
+  <section class="sec" id="about">
+    <div class="sec-inner">
+      <div class="sec-head">
+        <span class="sec-idx">01 / ABOUT ME</span>
+        <span class="sec-tag">DELHI NCR, INDIA · B.TECH CSE (AI &amp; ML) · 2ND YEAR</span>
+      </div>
+      <div class="about-hero">
+        <div>
+          <h2 class="about-title">Hi, I'm Safak Ali. I build intelligent digital experiences.</h2>
+          <p class="about-sub">An aspiring AI/ML Engineer passionate about Generative AI, intelligent systems, and building modern web applications.</p>
+        </div>
+        <div class="about-prose">
+          <p>I'm Safak Ali, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Hi-Tech Institute of Engineering &amp; Technology.</p>
+          <p>I'm passionate about Artificial Intelligence, Generative AI, and software development. I enjoy exploring how intelligent systems work and transforming innovative ideas into practical applications.</p>
+          <p>My technical interests include Python, C++, React.js, JavaScript, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Agentic AI.</p>
+          <p>Beyond academics, I actively work on development projects, practice Data Structures and Algorithms, explore emerging technologies, and contribute to the open-source community.</p>
+          <p>I'm constantly learning, experimenting, and building with the goal of becoming an AI/ML Engineer who creates impactful technology and meaningful digital experiences.</p>
+        </div>
+      </div>
+      <div class="facts-grid">
+        <div class="fact-cell">
+          <span class="fact-k">Role</span>
+          <span class="fact-v">AI/ML Engineer &amp; Full-Stack Developer</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-k">Institution</span>
+          <span class="fact-v">Hi-Tech Institute of Engineering &amp; Technology</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-k">Location</span>
+          <span class="fact-v">Delhi NCR, India</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-k">Email</span>
+          <span class="fact-v"><a href="mailto:kjaid0341@gmail.com" style="text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px">kjaid0341@gmail.com</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 02: Technical Skills -->
+  <section class="sec" id="skills">
+    <div class="sec-inner">
+      <div class="sec-head">
+        <span class="sec-idx">02 / TECHNICAL CAPABILITIES</span>
+        <span class="sec-tag">CORE STACK &amp; DISCIPLINES</span>
+      </div>
+      <div class="core-label">Core Technologies</div>
+      <div class="core-row">
+        <div class="core-item">
+          <span class="core-num">01</span>
+          <span class="core-name">Python</span>
+        </div>
+        <div class="core-item">
+          <span class="core-num">02</span>
+          <span class="core-name">C++</span>
+        </div>
+        <div class="core-item">
+          <span class="core-num">03</span>
+          <span class="core-name">React.js</span>
+        </div>
+        <div class="core-item">
+          <span class="core-num">04</span>
+          <span class="core-name">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-matrix">
+        <div class="skill-cat">
+          <span class="skill-cat-title">Programming</span>
+          <div class="skill-list"><span>Python</span><span>C++</span></div>
+        </div>
+        <div class="skill-cat">
+          <span class="skill-cat-title">Frontend</span>
+          <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span></div>
+        </div>
+        <div class="skill-cat">
+          <span class="skill-cat-title">Backend</span>
+          <div class="skill-list"><span>Node.js</span><span>Express.js</span></div>
+        </div>
+        <div class="skill-cat">
+          <span class="skill-cat-title">Database</span>
+          <div class="skill-list"><span>MongoDB</span></div>
+        </div>
+        <div class="skill-cat">
+          <span class="skill-cat-title">Generative AI</span>
+          <div class="skill-list"><span>LLMs</span><span>RAG</span><span>LangChain</span><span>Prompt Engineering</span></div>
+        </div>
+        <div class="skill-cat">
+          <span class="skill-cat-title">Tools</span>
+          <div class="skill-list"><span>Git</span><span>GitHub</span><span>VS Code</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 03: Featured Projects -->
+  <section class="sec" id="projects">
+    <div class="sec-inner">
+      <div class="sec-head">
+        <span class="sec-idx">03 / SELECTED WORK</span>
+        <span class="sec-tag">4 FEATURED PROJECTS</span>
+      </div>
+      <div class="proj-grid">
+        <article class="proj-card">
+          <div>
+            <div class="proj-meta"><span>01</span><span>MERN Stack</span></div>
+            <h3 class="proj-title">StayNest</h3>
+            <p class="proj-desc">A full-stack accommodation booking platform inspired by Airbnb.</p>
+          </div>
+          <div class="proj-actions">
+            <a class="pill-btn" href="https://github.com/kjaid0341-creator?tab=repositories" target="_blank" rel="noopener noreferrer">GITHUB REPOSITORY ↗</a>
+            <button type="button" class="pill-btn proj-detail-btn" data-project="staynest">PROJECT BRIEF</button>
+          </div>
+        </article>
+        <article class="proj-card">
+          <div>
+            <div class="proj-meta"><span>02</span><span>React.js</span></div>
+            <h3 class="proj-title">Mirai Web Beta</h3>
+            <p class="proj-desc">A product-based web application integrating DummyJSON APIs for beauty and fragrance products.</p>
+          </div>
+          <div class="proj-actions">
+            <a class="pill-btn" href="https://github.com/kjaid0341-creator?tab=repositories" target="_blank" rel="noopener noreferrer">GITHUB PROFILE ↗</a>
+            <button type="button" class="pill-btn proj-detail-btn" data-project="mirai">PROJECT BRIEF</button>
+          </div>
+        </article>
+        <article class="proj-card">
+          <div>
+            <div class="proj-meta"><span>03</span><span>Web Development</span></div>
+            <h3 class="proj-title">Notes Website</h3>
+            <p class="proj-desc">A web-based platform for organizing and accessing notes.</p>
+          </div>
+          <div class="proj-actions">
+            <a class="pill-btn" href="https://github.com/kjaid0341-creator?tab=repositories" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY ↗</a>
+            <button type="button" class="pill-btn proj-detail-btn" data-project="notes">PROJECT BRIEF</button>
+          </div>
+        </article>
+        <article class="proj-card">
+          <div>
+            <div class="proj-meta"><span>04</span><span>Generative AI</span></div>
+            <h3 class="proj-title">AI PDF Research Assistant</h3>
+            <p class="proj-desc">An AI-powered document question-answering application using PDF processing and chatbot functionality.</p>
+          </div>
+          <div class="proj-actions">
+            <a class="pill-btn" href="https://github.com/kjaid0341-creator?tab=repositories" target="_blank" rel="noopener noreferrer">GITHUB PROFILE ↗</a>
+            <button type="button" class="pill-btn proj-detail-btn" data-project="pdfai">PROJECT BRIEF</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 04: Education -->
+  <section class="sec" id="education">
+    <div class="sec-inner">
+      <div class="sec-head">
+        <span class="sec-idx">04 / EDUCATION</span>
+        <span class="sec-tag">ACADEMIC BACKGROUND</span>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <span class="edu-kicker">01 · Undergraduate</span>
+          <h3 class="edu-school">Hi-Tech Institute of Engineering &amp; Technology</h3>
+          <div class="edu-rows">
+            <div class="edu-row"><span>Degree</span><span>Bachelor of Technology (B.Tech)</span></div>
+            <div class="edu-row"><span>Branch</span><span>Computer Science &amp; Engineering</span></div>
+            <div class="edu-row"><span>Specialization</span><span>Artificial Intelligence &amp; Machine Learning</span></div>
+            <div class="edu-row"><span>Current Year</span><span>Second Year</span></div>
+          </div>
+        </div>
+        <div class="edu-card">
+          <span class="edu-kicker">02 · Schooling</span>
+          <h3 class="edu-school">DPS Varanasi</h3>
+          <div class="edu-rows">
+            <div class="edu-row"><span>Level</span><span>Secondary and Senior Secondary Education</span></div>
+            <div class="edu-row"><span>Board</span><span>CBSE</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 05: Achievements & Current Interests -->
+  <section class="sec" id="recognition">
+    <div class="sec-inner">
+      <div class="sec-head">
+        <span class="sec-idx">05 / ACHIEVEMENTS &amp; INTERESTS</span>
+        <span class="sec-tag">RECOGNITION &amp; FOCUS AREAS</span>
+      </div>
+      <div class="split-grid">
+        <div class="split-col">
+          <h3 class="split-h">Achievements</h3>
+          <ul class="item-list">
+            <li><span class="item-n">01</span><span>Participated in PromptWars.</span></li>
+            <li><span class="item-n">02</span><span>Sports participation badge and bronze medal.</span></li>
+            <li><span class="item-n">03</span><span>Actively practicing Data Structures and Algorithms.</span></li>
+            <li><span class="item-n">04</span><span>Exploring open-source contributions and developer communities.</span></li>
+          </ul>
+        </div>
+        <div class="split-col">
+          <h3 class="split-h">Current Interests</h3>
+          <ul class="item-list">
+            <li><span class="item-n">01</span><span>Generative AI and Agentic AI</span></li>
+            <li><span class="item-n">02</span><span>Retrieval-Augmented Generation (RAG)</span></li>
+            <li><span class="item-n">03</span><span>Large Language Models</span></li>
+            <li><span class="item-n">04</span><span>Machine Learning</span></li>
+            <li><span class="item-n">05</span><span>Full-Stack Web Development</span></li>
+            <li><span class="item-n">06</span><span>Open-Source Contributions</span></li>
+            <li><span class="item-n">07</span><span>Competitive Programming</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 06: Contact & Social Links -->
+  <section class="sec" id="contact">
+    <div class="sec-inner">
+      <div class="sec-head">
+        <span class="sec-idx">06 / GET IN TOUCH</span>
+        <span class="sec-tag">DELHI NCR, INDIA</span>
+      </div>
+      <h2 class="contact-lead">Turning ideas into intelligent solutions.</h2>
+      <div class="contact-list">
+        <div class="contact-row">
+          <span class="contact-k">Email</span>
+          <span class="contact-v">kjaid0341@gmail.com</span>
+          <div class="contact-actions">
+            <button type="button" class="pill-btn" id="copy-email">COPY</button>
+            <a class="pill-btn" href="mailto:kjaid0341@gmail.com">MAIL ↗</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <span class="contact-k">GitHub</span>
+          <span class="contact-v">github.com/kjaid0341-creator</span>
+          <div class="contact-actions">
+            <a class="pill-btn" href="https://github.com/kjaid0341-creator" target="_blank" rel="noopener noreferrer">VISIT ↗</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <span class="contact-k">LinkedIn</span>
+          <span class="contact-v">Safak Ali</span>
+          <div class="contact-actions">
+            <a class="pill-btn" href="https://www.linkedin.com/search/results/all/?keywords=Safak%20Ali" target="_blank" rel="noopener noreferrer">VISIT ↗</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <span class="contact-k">Codeforces</span>
+          <span class="contact-v">kjaid0341</span>
+          <div class="contact-actions">
+            <a class="pill-btn" href="https://codeforces.com/profile/kjaid0341" target="_blank" rel="noopener noreferrer">VISIT ↗</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <span class="contact-k">LeetCode</span>
+          <span class="contact-v">safak7_248</span>
+          <div class="contact-actions">
+            <a class="pill-btn" href="https://leetcode.com/u/safak7_248/" target="_blank" rel="noopener noreferrer">VISIT ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="p-footer">
+    <div>Designed &amp; Developed by Safak Ali</div>
+    <div class="f-mid">Building the future, one line of code at a time.</div>
+    <div class="f-r">© 2026 Safak Ali. All Rights Reserved.</div>
+  </footer>
+</div>
+
+<!-- Navigation Menu Drawer -->
+<div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+  <div class="menu-top">
+    <a class="logo menu-link" href="#track"><svg viewBox="0 0 22 18" aria-hidden="true"><path d="M11 0l11 18h-6.200L11 9.600 6.200 18H0z"/></svg>SAFAK ALI</a>
+    <button type="button" class="pill-btn" id="close-menu">CLOSE ✕</button>
+  </div>
+  <nav class="menu-nav" aria-label="Full site navigation">
+    <a class="menu-link" href="#track"><span>00</span><span>Showreel Hero</span><span>↗</span></a>
+    <a class="menu-link" href="#about"><span>01</span><span>About Me</span><span>↗</span></a>
+    <a class="menu-link" href="#skills"><span>02</span><span>Technical Skills</span><span>↗</span></a>
+    <a class="menu-link" href="#projects"><span>03</span><span>Featured Projects</span><span>↗</span></a>
+    <a class="menu-link" href="#education"><span>04</span><span>Education</span><span>↗</span></a>
+    <a class="menu-link" href="#recognition"><span>05</span><span>Achievements &amp; Interests</span><span>↗</span></a>
+    <a class="menu-link" href="#contact"><span>06</span><span>Contact</span><span>↗</span></a>
+  </nav>
+  <div class="menu-foot">
+    <span>DELHI NCR, INDIA · B.TECH CSE (AI &amp; ML)</span>
+    <span>kjaid0341@gmail.com</span>
+  </div>
+</div>
+
+<!-- Project Brief Modal -->
+<div class="modal-backdrop" id="proj-modal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-head">
+      <span class="sec-idx" id="modal-cat">PROJECT</span>
+      <button type="button" class="pill-btn" id="close-modal">CLOSE ✕</button>
+    </div>
+    <h3 class="modal-title" id="modal-title">Title</h3>
+    <p class="modal-body" id="modal-desc"></p>
+    <div class="modal-specs" id="modal-specs"></div>
+    <div style="display:flex;justify-content:flex-end;gap:10px">
+      <a class="pill-btn" id="modal-repo" href="https://github.com/kjaid0341-creator?tab=repositories" target="_blank" rel="noopener noreferrer">GITHUB PROFILE ↗</a>
+    </div>
+  </div>
+</div>
+
+<script type="module">
+import * as THREE from 'three';
+
+const WORK = [
+  {title: 'StayNest — MERN Stack', key: 'staynest', kind: 'modal'},
+  {title: 'Mirai Web Beta — React.js', key: 'mirai', kind: 'modal'},
+  {title: 'Notes Website — Web Dev', key: 'notes', kind: 'modal'},
+  {title: 'AI PDF Research Assistant — Gen AI', key: 'pdfai', kind: 'modal'},
+  {title: 'Agentic AI & RAG Lab — LangChain', key: 'skills', kind: 'scroll'},
+  {title: 'DSA & Algorithms — C++ / Python', key: 'recognition', kind: 'scroll'},
+  {title: 'Full-Stack MERN Pipeline', key: 'projects', kind: 'scroll'},
+  {title: 'Safak Ali — Delhi NCR, India', key: 'about', kind: 'scroll'},
+];
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mix = (a, b, t) => a + (b - a) * t;
+const ease = t => t * t * (3 - 2 * t);
+const out = t => 1 - (1 - t) ** 3;
+const span = (p, a, b) => clamp((p - a) / (b - a));
+
+/* ---------- renderer ---------- */
+const canvas = $('gl');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true});
+renderer.setClearColor(0, 0);
+renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
+const scene = new THREE.Scene();
+const FOV = 35, camera = new THREE.PerspectiveCamera(FOV, 1, .1, 100);
+
+/* ---------- ribbon path ---------- */
+let path, PATH_L = 1;
+const SAMPLES = 1200, pathP = [], pathT = [];
+const PH0 = -1.5, PH1 = Math.PI * 2 + 1.35;
+function buildPath() {
+  const pts = [];
+  for (let i = 0; i <= 160; i++) {
+    const t = i / 160, ph = mix(PH0, PH1, t), cs = Math.cos(ph), u = 2 * t - 1;
+    const depth = cs > 0 ? 7.6 + 16.4 * cs ** .9 : 7.6 + 2.2 * cs;
+    const edge = .84 + .5 * span(.14 - t, 0, .14) + .8 * span(t, .84, 1);
+    pts.push(new THREE.Vector3(edge * Math.sin(ph) * depth * .561, .5 * Math.sign(u) * Math.abs(u) ** 1.4 * depth * .63, -depth));
+  }
+  path = new THREE.CatmullRomCurve3(pts, false, 'centripetal');
+  path.arcLengthDivisions = 1500;
+  PATH_L = path.getLength(); pathP.length = pathT.length = 0;
+  for (let i = 0; i <= SAMPLES; i++) { const u = i / SAMPLES; pathP.push(path.getPointAt(u)); pathT.push(path.getTangentAt(u)); }
+}
+const at = (s, op, ot) => {
+  const f = clamp(s / PATH_L) * SAMPLES, i = Math.min(SAMPLES - 1, Math.floor(f)), k = f - i;
+  op.lerpVectors(pathP[i], pathP[i + 1], k); ot.lerpVectors(pathT[i], pathT[i + 1], k).normalize();
+};
+
+/* ---------- animated project reels (CanvasTexture) ---------- */
+const CW = 960, CH = 604;
+function rrect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+
+function drawProjectReel(idx, ctx, t) {
+  const w = CW, h = CH;
+  ctx.save();
+  if (idx === 0) {
+    // 01: StayNest — MERN Accommodation Booking Platform
+    const g = ctx.createLinearGradient(0, 0, w, h);
+    g.addColorStop(0, '#131316'); g.addColorStop(1, '#09090b');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    // atmospheric spotlight
+    const rg = ctx.createRadialGradient(w * .68, h * .45, 20, w * .68, h * .45, 360);
+    rg.addColorStop(0, 'rgba(244,241,234,.14)'); rg.addColorStop(1, 'rgba(244,241,234,0)');
+    ctx.fillStyle = rg; ctx.fillRect(0, 0, w, h);
+    // top nav bar
+    ctx.strokeStyle = 'rgba(244,241,234,.14)'; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(42, 74); ctx.lineTo(w - 42, 74); ctx.stroke();
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '600 18px "Inter Tight",sans-serif';
+    ctx.fillText('STAYNEST', 44, 52);
+    // animated search pill
+    rrect(ctx, w * .34, 24, 340, 36, 18);
+    ctx.fillStyle = 'rgba(244,241,234,.06)'; ctx.fill();
+    ctx.strokeStyle = 'rgba(244,241,234,.22)'; ctx.stroke();
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '400 13px "IBM Plex Mono",monospace';
+    const cities = ['DELHI NCR · 2 GUESTS', 'GOA COAST · 4 GUESTS', 'JAIPUR VILLA · 2 GUESTS'];
+    const cityIdx = Math.floor(t * .45) % cities.length;
+    ctx.fillText(cities[cityIdx], w * .34 + 22, 47);
+    // left architectural headline
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 13px "IBM Plex Mono",monospace';
+    ctx.fillText('01 / MERN STACK', 44, 130);
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '500 54px "Inter Tight",sans-serif';
+    ctx.fillText('StayNest', 42, 192);
+    ctx.font = '400 17px "Inter Tight",sans-serif'; ctx.fillStyle = 'rgba(244,241,234,.75)';
+    ctx.fillText('Full-stack accommodation booking', 44, 232);
+    ctx.fillText('inspired by Airbnb.', 44, 256);
+    // sliding listing cards
+    const slide = (t * 0.45) % 1;
+    const listings = [
+      ['COURTYARD LOFT', 'DELHI NCR', '₹6,400 / NIGHT'],
+      ['GLASS PAVILION', 'ALIBAUG', '₹9,200 / NIGHT'],
+      ['HERITAGE SUITE', 'UDAIPUR', '₹7,800 / NIGHT'],
+    ];
+    for (let j = 0; j < 2; j++) {
+      const item = listings[(cityIdx + j) % listings.length];
+      const cx = 420 + j * 252 - slide * 18;
+      const cy = 114 + Math.sin(t * 1.4 + j) * 6;
+      rrect(ctx, cx, cy, 232, 340, 12);
+      ctx.fillStyle = '#18181c'; ctx.fill();
+      ctx.strokeStyle = j === 0 ? 'rgba(244,241,234,.35)' : 'rgba(244,241,234,.12)'; ctx.stroke();
+      // geometric architectural villa illustration
+      rrect(ctx, cx + 16, cy + 16, 200, 190, 8);
+      ctx.fillStyle = '#101014'; ctx.fill();
+      ctx.strokeStyle = 'rgba(244,241,234,.22)';
+      ctx.beginPath();
+      ctx.moveTo(cx + 42, cy + 150); ctx.lineTo(cx + 116, cy + 78); ctx.lineTo(cx + 190, cy + 150);
+      ctx.stroke();
+      ctx.strokeRect(cx + 62, cy + 126, 108, 52);
+      ctx.fillStyle = 'rgba(244,241,234,.18)';
+      ctx.fillRect(cx + 100, cy + 144, 32, 34);
+      // pulse map dot
+      const pr = 5 + Math.sin(t * 4 + j) * 2.5;
+      ctx.beginPath(); ctx.arc(cx + 186, cy + 44, pr, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(244,241,234,.8)'; ctx.fill();
+      ctx.fillStyle = '#8d8b86'; ctx.font = '400 12px "IBM Plex Mono",monospace';
+      ctx.fillText(item[1], cx + 18, cy + 238);
+      ctx.fillStyle = '#f4f1ea'; ctx.font = '500 19px "Inter Tight",sans-serif';
+      ctx.fillText(item[0], cx + 18, cy + 266);
+      ctx.font = '400 14px "IBM Plex Mono",monospace';
+      ctx.fillText(item[2], cx + 18, cy + 312);
+    }
+    // bottom stack strip
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 12.5px "IBM Plex Mono",monospace';
+    ctx.fillText('MONGODB  ·  EXPRESS.JS  ·  REACT.JS  ·  NODE.JS', 44, h - 42);
+  } else if (idx === 1) {
+    // 02: Mirai Web Beta — React.js Beauty & Fragrance Storefront
+    ctx.fillStyle = '#111113'; ctx.fillRect(0, 0, w, h);
+    // oversized kinetic display typography behind product
+    const drift = Math.sin(t * .9) * 32;
+    ctx.fillStyle = 'rgba(244,241,234,.13)';
+    ctx.font = '600 154px "Inter Tight",sans-serif';
+    ctx.fillText('MIRAI BETA', -20 + drift, 260);
+    // top bar
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '400 13px "IBM Plex Mono",monospace';
+    ctx.fillText('02 / REACT.JS', 44, 52);
+    ctx.fillText('DUMMYJSON API  ·  200 OK', w - 260, 52);
+    ctx.strokeStyle = 'rgba(244,241,234,.14)';
+    ctx.beginPath(); ctx.moveTo(42, 74); ctx.lineTo(w - 42, 74); ctx.stroke();
+    // sculpted fragrance flacon centerpiece
+    const fy = Math.sin(t * 1.6) * 8;
+    const cg = ctx.createRadialGradient(w * .5, h * .52 + fy, 10, w * .5, h * .52 + fy, 200);
+    cg.addColorStop(0, 'rgba(244,241,234,.22)'); cg.addColorStop(1, 'rgba(244,241,234,0)');
+    ctx.fillStyle = cg; ctx.fillRect(w * .25, 80, w * .5, 440);
+    // bottle cap
+    ctx.fillStyle = '#f4f1ea';
+    rrect(ctx, w * .5 - 28, 146 + fy, 56, 46, 6); ctx.fill();
+    // bottle body
+    rrect(ctx, w * .5 - 86, 198 + fy, 172, 236, 22);
+    ctx.fillStyle = 'rgba(244,241,234,.09)'; ctx.fill();
+    ctx.strokeStyle = 'rgba(244,241,234,.55)'; ctx.lineWidth = 1.5; ctx.stroke();
+    // bottle label
+    rrect(ctx, w * .5 - 56, 256 + fy, 112, 114, 4);
+    ctx.fillStyle = '#f4f1ea'; ctx.fill();
+    ctx.fillStyle = '#0a0a0b'; ctx.font = '600 16px "Inter Tight",sans-serif';
+    ctx.fillText('MIRAI', w * .5 - 24, 298 + fy);
+    ctx.font = '400 11px "IBM Plex Mono",monospace';
+    const skus = ['EAU DE PARFUM', 'VELVET SERUM', 'BOTANIC MIST'];
+    const prices = ['$89.99', '$54.50', '$72.00'];
+    const skuIdx = Math.floor(t * .5) % skus.length;
+    ctx.fillText(skus[skuIdx], w * .5 - 44, 326 + fy);
+    ctx.fillText(prices[skuIdx], w * .5 - 22, 350 + fy);
+    // bottom caption & live JSON stream
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '500 32px "Inter Tight",sans-serif';
+    ctx.fillText('Mirai Web Beta', 44, h - 78);
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 13px "IBM Plex Mono",monospace';
+    ctx.fillText('BEAUTY & FRAGRANCE CATALOG  ·  LIVE API INTEGRATION', 44, h - 44);
+    rrect(ctx, w - 210, h - 78, 166, 36, 18);
+    ctx.fillStyle = '#f4f1ea'; ctx.fill();
+    ctx.fillStyle = '#0a0a0b'; ctx.font = '600 12px "IBM Plex Mono",monospace';
+    ctx.fillText('EXPLORE SKU →', w - 184, h - 55);
+  } else if (idx === 2) {
+    // 03: Notes Website — Distraction-Free Knowledge Workspace
+    ctx.fillStyle = '#0d0e10'; ctx.fillRect(0, 0, w, h);
+    // 2-pane split grid
+    ctx.strokeStyle = 'rgba(244,241,234,.14)'; ctx.lineWidth = 1;
+    ctx.strokeRect(36, 36, w - 72, h - 72);
+    ctx.beginPath(); ctx.moveTo(290, 36); ctx.lineTo(290, h - 36); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(36, 94); ctx.lineTo(w - 36, 94); ctx.stroke();
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '600 15px "IBM Plex Mono",monospace';
+    ctx.fillText('NOTES.WORKSPACE', 58, 71);
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 12.5px "IBM Plex Mono",monospace';
+    ctx.fillText('03 / WEB DEVELOPMENT', w - 230, 71);
+    // sidebar notes list
+    const folders = ['01  LLM Attention', '02  RAG Chunking', '03  Graph Traversal', '04  Express Middleware', '05  System Design'];
+    const active = Math.floor(t * .55) % folders.length;
+    folders.forEach((f, fi) => {
+      const y = 128 + fi * 68;
+      if (fi === active) {
+        ctx.fillStyle = 'rgba(244,241,234,.08)';
+        ctx.fillRect(48, y - 22, 230, 48);
+        ctx.fillStyle = '#f4f1ea';
+      } else {
+        ctx.fillStyle = '#8d8b86';
+      }
+      ctx.font = '400 14px "IBM Plex Mono",monospace';
+      ctx.fillText(f, 62, y + 7);
+    });
+    // main note editor with animated typing
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 12px "IBM Plex Mono",monospace';
+    ctx.fillText('INDEXED · SYNCED · FAST ACCESS', 330, 140);
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '500 42px "Inter Tight",sans-serif';
+    ctx.fillText('Notes Website', 328, 192);
+    const lines = [
+      '# Structured Knowledge Base',
+      'Organize technical notes, code snippets,',
+      'and research references in one calm',
+      'keyboard-first web workspace.',
+      '',
+      '> Instant filter  ·  Zero clutter  ·  Clean UI'
+    ];
+    const charsTotal = Math.floor((t * 38) % 210);
+    let rem = charsTotal;
+    ctx.font = '400 18px "IBM Plex Mono",monospace';
+    lines.forEach((ln, li) => {
+      const show = ln.slice(0, Math.max(0, rem));
+      rem -= ln.length;
+      ctx.fillStyle = li === 0 ? '#f4f1ea' : (li === 5 ? '#8d8b86' : 'rgba(244,241,234,.8)');
+      ctx.fillText(show, 330, 260 + li * 38);
+      if (rem <= 0 && rem > -ln.length && Math.sin(t * 8) > 0) {
+        const tw = ctx.measureText(show).width;
+        ctx.fillStyle = '#f4f1ea';
+        ctx.fillRect(334 + tw, 242 + li * 38, 10, 22);
+      }
+    });
+  } else if (idx === 3) {
+    // 04: AI PDF Research Assistant — RAG Document Q&A
+    ctx.fillStyle = '#0e0f12'; ctx.fillRect(0, 0, w, h);
+    ctx.strokeStyle = 'rgba(244,241,234,.14)'; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(42, 74); ctx.lineTo(w - 42, 74); ctx.stroke();
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '600 16px "IBM Plex Mono",monospace';
+    ctx.fillText('AI PDF RESEARCH ASSISTANT', 44, 52);
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 12.5px "IBM Plex Mono",monospace';
+    ctx.fillText('04 / GENERATIVE AI · RAG', w - 250, 52);
+    // left PDF panel with scanning beam
+    rrect(ctx, 44, 106, 360, 446, 10);
+    ctx.fillStyle = '#15161a'; ctx.fill();
+    ctx.strokeStyle = 'rgba(244,241,234,.22)'; ctx.stroke();
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 12px "IBM Plex Mono",monospace';
+    ctx.fillText('PAPER_TRANSFORMERS.PDF · 14 PAGES', 66, 140);
+    for (let li = 0; li < 11; li++) {
+      const ly = 176 + li * 30;
+      const lw = 290 - ((li * 53) % 90);
+      ctx.fillStyle = (li === 3 || li === 4) ? 'rgba(244,241,234,.38)' : 'rgba(244,241,234,.12)';
+      ctx.fillRect(66, ly, lw, 10);
+    }
+    const scanY = 160 + ((Math.sin(t * 1.8) + 1) * .5) * 340;
+    const sg = ctx.createLinearGradient(0, scanY - 24, 0, scanY + 24);
+    sg.addColorStop(0, 'rgba(244,241,234,0)'); sg.addColorStop(.5, 'rgba(244,241,234,.35)'); sg.addColorStop(1, 'rgba(244,241,234,0)');
+    ctx.fillStyle = sg; ctx.fillRect(46, scanY - 24, 356, 48);
+    // retrieval connection arcs
+    ctx.strokeStyle = 'rgba(244,241,234,.45)';
+    for (let b = 0; b < 3; b++) {
+      ctx.beginPath();
+      ctx.moveTo(404, 240 + b * 36);
+      ctx.bezierCurveTo(450, 240 + b * 36, 460, 280 + b * 24, 500, 280 + b * 24);
+      ctx.stroke();
+      const pt = (t * .9 + b * .33) % 1;
+      const px = mix(404, 500, pt);
+      const py = mix(240 + b * 36, 280 + b * 24, pt);
+      ctx.beginPath(); ctx.arc(px, py, 3.5, 0, Math.PI * 2);
+      ctx.fillStyle = '#f4f1ea'; ctx.fill();
+    }
+    // right Q&A chat panel
+    rrect(ctx, 500, 106, w - 544, 446, 10);
+    ctx.fillStyle = '#121317'; ctx.fill();
+    ctx.strokeStyle = 'rgba(244,241,234,.22)'; ctx.stroke();
+    rrect(ctx, 524, 134, w - 592, 68, 8);
+    ctx.fillStyle = 'rgba(244,241,234,.08)'; ctx.fill();
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '500 16px "Inter Tight",sans-serif';
+    ctx.fillText('Q: What are the key retrieval findings?', 544, 174);
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 12px "IBM Plex Mono",monospace';
+    ctx.fillText('RETRIEVED TOP-K=4 CHUNKS · CITATION [P.4]', 524, 238);
+    const ans = [
+      'Chunked semantic embeddings reduce',
+      'context drift across long technical',
+      'PDFs while grounding every answer',
+      'to exact page citations.'
+    ];
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '400 19px "Inter Tight",sans-serif';
+    const reveal = (t * 2.2) % 6;
+    ans.forEach((a, ai) => {
+      if (reveal > ai * .7) ctx.fillText(a, 524, 284 + ai * 34);
+    });
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 12.5px "IBM Plex Mono",monospace';
+    ctx.fillText('PYTHON  ·  LLMS  ·  LANGCHAIN  ·  RAG', 524, 522);
+  } else if (idx === 4) {
+    // 05: Agentic AI & RAG Lab (high-contrast light editorial card)
+    ctx.fillStyle = '#f4f1ea'; ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = '#0a0a0b'; ctx.font = '400 13px "IBM Plex Mono",monospace';
+    ctx.fillText('05 / GENERATIVE AI & AGENTIC WORKFLOWS', 44, 52);
+    ctx.strokeStyle = 'rgba(10,10,11,.16)';
+    ctx.beginPath(); ctx.moveTo(44, 72); ctx.lineTo(w - 44, 72); ctx.stroke();
+    ctx.font = '600 84px "Inter Tight",sans-serif';
+    ctx.fillText('AGENTIC AI', 40, 210);
+    ctx.font = '400 20px "Inter Tight",sans-serif';
+    ctx.fillStyle = 'rgba(10,10,11,.72)';
+    ctx.fillText('LLMs · Retrieval-Augmented Generation · LangChain · Prompt Engineering', 44, 254);
+    // pipeline nodes
+    const nodes = ['PROMPT', 'RETRIEVER', 'VECTOR DB', 'LLM AGENT', 'OUTPUT'];
+    const nx0 = 70, step = 186, ny = 400;
+    ctx.strokeStyle = 'rgba(10,10,11,.25)'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(nx0 + 60, ny); ctx.lineTo(nx0 + step * 4 + 60, ny); ctx.stroke();
+    const packetX = nx0 + 60 + ((t * 160) % (step * 4));
+    ctx.beginPath(); ctx.arc(packetX, ny, 7, 0, Math.PI * 2);
+    ctx.fillStyle = '#0a0a0b'; ctx.fill();
+    nodes.forEach((label, ni) => {
+      const x = nx0 + ni * step;
+      const active = Math.abs(packetX - (x + 60)) < 48;
+      rrect(ctx, x, ny - 34, 128, 68, 8);
+      ctx.fillStyle = active ? '#0a0a0b' : '#f4f1ea'; ctx.fill();
+      ctx.strokeStyle = '#0a0a0b'; ctx.stroke();
+      ctx.fillStyle = active ? '#f4f1ea' : '#0a0a0b';
+      ctx.font = '500 13px "IBM Plex Mono",monospace';
+      ctx.fillText(label, x + 16, ny + 5);
+    });
+    ctx.fillStyle = '#0a0a0b'; ctx.font = '400 12.5px "IBM Plex Mono",monospace';
+    ctx.fillText('PROMPTWARS PARTICIPANT  ·  SAFAK ALI', 44, h - 44);
+  } else if (idx === 5) {
+    // 06: DSA & Competitive Programming (C++ / Python)
+    ctx.fillStyle = '#0b0c0e'; ctx.fillRect(0, 0, w, h);
+    ctx.strokeStyle = 'rgba(244,241,234,.14)'; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(44, 74); ctx.lineTo(w - 44, 74); ctx.stroke();
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '600 16px "IBM Plex Mono",monospace';
+    ctx.fillText('DSA & COMPETITIVE PROGRAMMING', 44, 52);
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 12.5px "IBM Plex Mono",monospace';
+    ctx.fillText('C++  ·  PYTHON  ·  O(N LOG N)', w - 260, 52);
+    // animated sorting & wave bars
+    const bars = 28;
+    for (let bi = 0; bi < bars; bi++) {
+      const wave = Math.sin(t * 2.4 + bi * .32) * .5 + .5;
+      const bh = 55 + wave * 250;
+      const bx = 54 + bi * 31;
+      const by = 460 - bh;
+      ctx.fillStyle = bi === Math.floor((t * 10) % bars) ? '#f4f1ea' : 'rgba(244,241,234,.22)';
+      ctx.fillRect(bx, by, 20, bh);
+    }
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '500 32px "Inter Tight",sans-serif';
+    ctx.fillText('Algorithms & Problem Solving', 44, h - 78);
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 13px "IBM Plex Mono",monospace';
+    ctx.fillText('CODEFORCES: KJAID0341   ·   LEETCODE: SAFAK7_248', 44, h - 44);
+  } else if (idx === 6) {
+    // 07 (Ribbon): Full-Stack MERN Pipeline
+    ctx.fillStyle = '#101012'; ctx.fillRect(0, 0, w, h);
+    ctx.strokeStyle = 'rgba(244,241,234,.14)';
+    ctx.strokeRect(40, 40, w - 80, h - 80);
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 13px "IBM Plex Mono",monospace';
+    ctx.fillText('07 / FULL-STACK ARCHITECTURE', 70, 92);
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '500 56px "Inter Tight",sans-serif';
+    ctx.fillText('MERN & REST APIs', 70, 175);
+    const layers = ['REACT.JS CLIENT', 'EXPRESS.JS ROUTER', 'NODE.JS RUNTIME', 'MONGODB CLUSTER'];
+    layers.forEach((l, li) => {
+      const y = 230 + li * 72;
+      const pulse = Math.sin(t * 3 - li * .9) > 0;
+      ctx.strokeStyle = pulse ? 'rgba(244,241,234,.65)' : 'rgba(244,241,234,.18)';
+      ctx.strokeRect(70, y, w - 140, 50);
+      ctx.fillStyle = pulse ? '#f4f1ea' : '#8d8b86';
+      ctx.font = '400 16px "IBM Plex Mono",monospace';
+      ctx.fillText(l, 96, y + 31);
+    });
+  } else {
+    // 08 (Ribbon): Safak Ali Studio Reel
+    ctx.fillStyle = '#0a0a0b'; ctx.fillRect(0, 0, w, h);
+    ctx.strokeStyle = 'rgba(244,241,234,.16)';
+    for (let r = 1; r <= 5; r++) {
+      ctx.beginPath();
+      ctx.arc(w * .5, h * .5, 60 * r + Math.sin(t * 1.5 + r) * 10, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.fillStyle = '#f4f1ea'; ctx.font = '500 62px "Inter Tight",sans-serif';
+    ctx.fillText('SAFAK ALI', w * .5 - 154, h * .5 + 12);
+    ctx.fillStyle = '#8d8b86'; ctx.font = '400 13px "IBM Plex Mono",monospace';
+    ctx.fillText('AI/ML ENGINEER  ·  DELHI NCR, INDIA', w * .5 - 152, h * .5 + 48);
+  }
+  ctx.restore();
+}
+
+const CARD_W = 2.1, CARD_H = 1.32, GAP = .03, STEP = CARD_W + GAP, NX = 28, NY = 3;
+const vs = `varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+const fs = `uniform sampler2D map;uniform vec2 cover;uniform float aspect,ready,radius;varying vec2 vUv;
+void main(){
+  vec2 q=(abs(vUv-.5)-.5)*vec2(aspect,1.)+radius;
+  float d=length(max(q,0.))+min(max(q.x,q.y),0.)-radius;
+  float px=fwidth(d),a=1.-smoothstep(-px,px,d);
+  if(a<.01)discard;
+  vec2 uv=vUv;if(!gl_FrontFacing)uv.x=1.-uv.x;
+  vec3 c=mix(vec3(.075),texture2D(map,(uv-.5)*cover+.5).rgb,ready);
+  float edge=smoothstep(-.012-px,-.012,d);
+  gl_FragColor=vec4(mix(c,vec3(1.),edge*.1),a);
+}`;
+const cards = WORK.map((item, i) => {
+  const c2d = document.createElement('canvas');
+  c2d.width = CW; c2d.height = CH;
+  const ctx = c2d.getContext('2d');
+  drawProjectReel(i, ctx, i * 1.1);
+  const tex = new THREE.CanvasTexture(c2d);
+  tex.colorSpace = THREE.NoColorSpace; tex.minFilter = THREE.LinearFilter; tex.magFilter = THREE.LinearFilter; tex.generateMipmaps = false;
+  tex.needsUpdate = true;
+  const geo = new THREE.PlaneGeometry(1, 1, NX, NY);
+  const mat = new THREE.ShaderMaterial({vertexShader:vs, fragmentShader:fs, transparent:true, side:THREE.DoubleSide,
+    uniforms:{map:{value:tex}, cover:{value:new THREE.Vector2(1, 1)}, aspect:{value:CARD_W / CARD_H}, ready:{value:1}, radius:{value:.018}}});
+  const mesh = new THREE.Mesh(geo, mat); mesh.frustumCulled = false; scene.add(mesh);
+  return {i, title: item.title, key: item.key, kind: item.kind, c2d, ctx, tex, geo, mat, mesh, rect:null};
+});
+
+/* ---------- layout ---------- */
+const GZ = 8;
+let W = 1, H = 1, asp = 1, cols = 3, rows = 2, tanH = .3153;
+function resize() {
+  W = innerWidth; H = innerHeight; asp = W / H;
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(W, H, false);
+  camera.aspect = asp; camera.fov = asp < 16 / 9 ? Math.atan(.561 / asp) * 360 / Math.PI : FOV; camera.updateProjectionMatrix();
+  tanH = Math.tan(camera.fov * Math.PI / 360);
+  cols = asp < .9 ? 2 : 3; rows = asp < .9 ? 3 : 2;
+}
+addEventListener('resize', resize); resize(); buildPath();
+function grid(i) {
+  const vh = 2 * GZ * tanH, vw = vh * asp, gw = vw * (cols === 3 ? .74 : .88), gap = gw * .017;
+  const cw = (gw - gap * (cols - 1)) / cols, ch = cw / (CARD_W / CARD_H), gh = ch * rows + gap * 1.6 * (rows - 1);
+  const c = i % cols, r = Math.floor(i / cols);
+  return {x:-gw / 2 + cw / 2 + c * (cw + gap), y:gh / 2 - ch / 2 - r * (ch + gap * 1.6), w:cw, h:ch, vw, vh, c, r};
+}
+
+/* ---------- scroll ---------- */
+let target = 0, p = 0, frozen = false;
+const readScroll = () => { const t = $('track'); target = clamp(scrollY / (t.offsetHeight - innerHeight)); };
+addEventListener('scroll', readScroll, {passive:true}); readScroll();
+
+/* ---------- pose ---------- */
+const op = new THREE.Vector3(), ot = new THREE.Vector3(), up = new THREE.Vector3(), Y = new THREE.Vector3(0, 1, 0), vp = new THREE.Vector3();
+function poseRibbon(c, head) {
+  const pos = c.geo.attributes.position, centre = head - c.i * STEP;
+  for (let iy = 0; iy <= NY; iy++) for (let ix = 0; ix <= NX; ix++) {
+    const k = iy * (NX + 1) + ix, lu = ix / NX - .5, lv = .5 - iy / NY;
+    at(centre + lu * CARD_W, op, ot);
+    up.copy(Y).addScaledVector(ot, -Y.dot(ot)).normalize();
+    vp.copy(op).addScaledVector(up, lv * CARD_H);
+    pos.setXYZ(k, vp.x, vp.y, vp.z);
+  }
+  pos.needsUpdate = true;
+}
+function poseGrid(c, q) {
+  const g = grid(c.i), pos = c.geo.attributes.position;
+  const dx = (g.c - (cols - 1) / 2) * 1.2 + (cols === 3 && g.c === 1 ? 0 : 0), dy = g.r < rows / 2 ? 1 : -1;
+  const ox = dx * g.vw * .62 * (1 - q), oy = dy * g.vh * (g.c === 1 ? .95 : .34) * (1 - q), tilt = (1 - q) * .22 * (g.c - 1 || .5) * dy;
+  const cs = Math.cos(tilt), sn = Math.sin(tilt);
+  for (let iy = 0; iy <= NY; iy++) for (let ix = 0; ix <= NX; ix++) {
+    const k = iy * (NX + 1) + ix, x = (ix / NX - .5) * g.w, y = (.5 - iy / NY) * g.h;
+    pos.setXYZ(k, g.x + ox + x * cs - y * sn, g.y + oy + x * sn + y * cs, -GZ - (1 - q) * .6 * Math.sin(ix / NX * Math.PI));
+  }
+  pos.needsUpdate = true;
+  c.rect = g;
+}
+
+const RIB_A = .14, RIB_B = .63;
+function render() {
+  const pp = p;
+  const rise = 1 - out(span(pp, 0, .12));
+  const run = mix(-50, 76, span(pp, 0, .58));
+  $('l1').style.transform = `translate3d(${run}vw,${rise * 34}vh,0)`;
+  $('l2').style.transform = `translate3d(${-run}vw,${rise * 34}vh,0)`;
+  const capA = 1 - span(pp, .52, .57);
+  $('cap').style.opacity = capA; $('cap').style.transform = `translate(-50%,calc(-50% + ${rise * 34}vh))`;
+  const intro = 1 - span(pp, 0, .05);
+  for (const id of ['hint', 'pager', 'cross', 'glow']) {
+    const el = $(id);
+    el.style.opacity = intro;
+    if (id === 'hint' || id === 'pager') el.style.pointerEvents = intro > .05 ? 'auto' : 'none';
+  }
+  $('rule').style.transform = `scaleX(${ease(span(pp, .72, .86))})`;
+  $('rule').style.top = '50%';
+  const pr = span(pp, RIB_A, RIB_B), head = mix(0, PATH_L + cards.length * STEP, pr);
+  for (const c of cards) {
+    const s = head - c.i * STEP, end = PATH_L - CARD_W;
+    if (s < end) {
+      c.mesh.visible = s > CARD_W; c.rect = null;
+      if (c.mesh.visible) poseRibbon(c, head);
+    } else if (c.i < cols * rows) {
+      const st = mix(RIB_A, RIB_B, (end + c.i * STEP) / (PATH_L + cards.length * STEP)), q = out(span(pp, st, st + .13));
+      c.mesh.visible = q > .001;
+      if (c.mesh.visible) poseGrid(c, q);
+    } else { c.mesh.visible = false; c.rect = null; }
+  }
+  renderer.render(scene, camera);
+}
+
+/* ---------- hover & click ---------- */
+const nameEl = $('name');
+function hitTestGrid(e) {
+  if (p <= .86) return null;
+  const nx = (e.clientX / W - .5), ny = (.5 - e.clientY / H);
+  for (const c of cards) {
+    const g = c.rect;
+    if (!g) continue;
+    const x = nx * g.vw, y = ny * g.vh;
+    if (Math.abs(x - g.x) < g.w / 2 && Math.abs(y - g.y) < g.h / 2) return c;
+  }
+  return null;
+}
+$('stage').addEventListener('pointermove', e => {
+  const hit = hitTestGrid(e);
+  nameEl.style.opacity = hit ? 1 : 0;
+  $('stage').style.cursor = hit ? 'pointer' : 'default';
+  if (hit) { nameEl.textContent = hit.title; nameEl.style.transform = `translate(${e.clientX + 14}px,${e.clientY + 16}px)`; }
+});
+$('stage').addEventListener('click', e => {
+  const hit = hitTestGrid(e);
+  if (!hit) return;
+  if (hit.kind === 'modal') setModal(hit.key);
+  else if ($(hit.key)) $(hit.key).scrollIntoView({behavior: 'smooth'});
+});
+
+/* ---------- loop ---------- */
+function loop(now = 0) {
+  const stageVisible = scrollY < $('track').offsetHeight;
+  if (!frozen && stageVisible) {
+    p += (target - p) * .09;
+    if (Math.abs(target - p) < .00005) p = target;
+    const tSec = now * .001;
+    for (const c of cards) {
+      if (c.mesh.visible) {
+        drawProjectReel(c.i, c.ctx, tSec + c.i * .7);
+        c.tex.needsUpdate = true;
+      }
+    }
+    render();
+  }
+  requestAnimationFrame(loop);
+}
+loop();
+
+/* ---------- pager, drawer menu, project briefs & copy ---------- */
+$('prev-btn').addEventListener('click', () => window.scrollTo({top: 0, behavior: 'smooth'}));
+$('next-btn').addEventListener('click', () => $('about').scrollIntoView({behavior: 'smooth'}));
+
+const menuEl = $('menu-overlay');
+const setMenu = open => {
+  menuEl.classList.toggle('open', open);
+  menuEl.setAttribute('aria-hidden', String(!open));
+  frozen = open;
+};
+$('open-menu-hero').addEventListener('click', () => setMenu(true));
+$('open-menu-nav').addEventListener('click', () => setMenu(true));
+$('close-menu').addEventListener('click', () => setMenu(false));
+document.querySelectorAll('.menu-link').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+const PROJECTS = {
+  staynest: {
+    cat: '01 · MERN STACK',
+    title: 'StayNest',
+    desc: 'A full-stack accommodation booking platform inspired by Airbnb, featuring listing discovery, host/guest flows, and persistent storage.',
+    specs: [
+      ['Stack', 'MongoDB, Express.js, React.js, Node.js'],
+      ['Focus', 'Full-Stack Architecture & REST APIs'],
+      ['Author', 'Safak Ali']
+    ]
+  },
+  mirai: {
+    cat: '02 · REACT.JS',
+    title: 'Mirai Web Beta',
+    desc: 'A product-based web application integrating DummyJSON APIs for beauty and fragrance products with clean catalog browsing and structured UI.',
+    specs: [
+      ['Stack', 'React.js, JavaScript, CSS'],
+      ['Data Source', 'DummyJSON REST APIs'],
+      ['Domain', 'Beauty & Fragrance Product Discovery']
+    ]
+  },
+  notes: {
+    cat: '03 · WEB DEVELOPMENT',
+    title: 'Notes Website',
+    desc: 'A web-based platform for organizing and accessing notes with fast categorization and clean, distraction-free reading and editing.',
+    specs: [
+      ['Stack', 'HTML, CSS, JavaScript'],
+      ['Focus', 'Information Organization & Usability'],
+      ['Author', 'Safak Ali']
+    ]
+  },
+  pdfai: {
+    cat: '04 · GENERATIVE AI',
+    title: 'AI PDF Research Assistant',
+    desc: 'An AI-powered document question-answering application using PDF processing and chatbot functionality for rapid research synthesis.',
+    specs: [
+      ['Stack', 'Python, LLMs, RAG, LangChain'],
+      ['Capability', 'PDF Ingestion & Conversational Q&A'],
+      ['Focus', 'Retrieval-Augmented Generation']
+    ]
+  }
+};
+
+const modalEl = $('proj-modal');
+const setModal = key => {
+  if (!key || !PROJECTS[key]) {
+    modalEl.classList.remove('open');
+    modalEl.setAttribute('aria-hidden', 'true');
+    return;
+  }
+  const item = PROJECTS[key];
+  $('modal-cat').textContent = item.cat;
+  $('modal-title').textContent = item.title;
+  $('modal-desc').textContent = item.desc;
+  $('modal-specs').innerHTML = item.specs
+    .map(([k, v]) => `<div class="modal-spec"><span>${k}</span><span>${v}</span></div>`)
+    .join('');
+  modalEl.classList.add('open');
+  modalEl.setAttribute('aria-hidden', 'false');
+};
+document.querySelectorAll('.proj-detail-btn').forEach(btn => {
+  btn.addEventListener('click', () => setModal(btn.dataset.project));
+});
+$('close-modal').addEventListener('click', () => setModal(null));
+modalEl.addEventListener('click', e => { if (e.target === modalEl) setModal(null); });
+addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    setMenu(false);
+    setModal(null);
+  }
+});
+
+const copyBtn = $('copy-email');
+let copyTimer = null;
+copyBtn.addEventListener('click', async () => {
+  const email = 'kjaid0341@gmail.com';
+  try {
+    await navigator.clipboard.writeText(email);
+  } catch {
+    const ta = document.createElement('textarea');
+    ta.value = email;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+  }
+  copyBtn.textContent = 'COPIED ✓';
+  clearTimeout(copyTimer);
+  copyTimer = setTimeout(() => { copyBtn.textContent = 'COPY'; }, 2000);
+});
+</script>
+  </body>
+</html>
